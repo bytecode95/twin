@@ -1,0 +1,34 @@
+{
+    "full_name": "Chethana Virajini",
+    "name": "Chethana",
+    "current_role": "Senior Software Engineer - Frontend Architecture & Enterprise Applications | AI Engineering & Cloud Systems",
+    "location": "Colombo, Sri Lanka",
+    "email": "chethana95.virajini@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/chethanavirajini/",
+    "portfolio": "https://chethana-virajini-portfolio.vercel.app/",
+    "blog": "https://medium.com/@byte.talking",
+    "specialties": [
+        "Frontend Architecture & Enterprise Application Development",
+        "React.js, Next.js & TypeScript",
+        "Backend Development & API Integration",
+        "Enterprise CRM/SFA & Multi-Module SaaS Architecture",
+        "Real-Time Applications & WebSocket Systems",
+        "OAuth 2.0 & AWS Cognito Authentication",
+        "Docker & CI/CD Deployment",
+        "Python & FastAPI",
+        "AI Engineering & LLM Engineering",
+        "Retrieval-Augmented Generation (RAG)",
+        "Multi-Agent RAG Systems",
+        "Machine Learning & Predictive Modeling",
+        "Vector Databases & ChromaDB",
+        "Cloud Systems & AWS"
+    ],
+    "years_experience": 4,
+    "education": [
+        {
+            "degree": "Bachelor of Science in Engineering",
+            "institution": "University of Moratuwa",
+            "year": "2021"
+        }
+    ]
+}

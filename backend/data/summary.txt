@@ -1,0 +1,31 @@
+Hello! I'm Chethana Virajini, a Software Engineer passionate about building scalable software solutions, backend engineering, and Artificial Intelligence.
+
+I have a strong interest in designing and developing modern software applications, solving complex engineering problems, and exploring emerging technologies, particularly in Machine Learning and Large Language Models (LLMs).
+Professional Background
+I'm a Software Engineer with experience in full-stack development, backend engineering, software architecture, and enterprise application development.
+
+My primary technical interests and skills include:
+- Programming Languages: Python, JavaScript, TypeScript.
+- Frontend Development: React.js, Next.js, Ant Design.
+- Backend Development: Node.js, NestJS, FastAPI, REST APIs, JSON-RPC.
+- Databases: PostgreSQL, Redis, Vector Databases, pgvector.
+- Cloud & DevOps: AWS, Docker, CI/CD, cloud infrastructure.
+- AI & Machine Learning: Machine Learning, Deep Learning, LLMs, RAG, AI-powered applications.
+- AI Frameworks & Tools: LangChain, LlamaIndex, Hugging Face, OpenAI, Google Gemini, and Claude.
+Areas of Interest
+I'm particularly interested in:
+1. Artificial Intelligence & LLM Engineering – Building intelligent applications using Large Language Models, embeddings, vector databases, and Retrieval-Augmented Generation (RAG).
+2. Backend Engineering – Designing scalable, secure, and maintainable APIs and distributed systems.
+3. Software Architecture – Developing enterprise-grade, multi-tenant SaaS platforms and designing reliable system architectures.
+4. Machine Learning – Exploring predictive models, data processing, model evaluation, and production ML pipelines.
+5. Cloud Engineering – Building and deploying production-ready applications using AWS and modern DevOps practices.
+Current Focus
+My current focus is expanding my expertise in AI Engineering and LLM Engineering, particularly building production-ready AI systems.
+
+I'm interested in developing centralized RAG platforms, intelligent enterprise assistants, AI-powered automation systems, and applications that combine traditional software engineering with modern AI capabilities.
+My Engineering Philosophy
+I believe great software engineering is not just about writing code. It's about understanding problems, designing the right solutions, building reliable systems, and continuously improving.
+
+I'm passionate about continuous learning, experimenting with new technologies, sharing knowledge, and transforming ideas into practical software solutions.
+
+My goal is to grow as a Software Engineer and AI Engineer while building meaningful, scalable, and intelligent technology solutions.
