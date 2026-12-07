@@ -14,6 +14,11 @@ function Assert-Success([string]$Step) {
 
 Write-Host "Deploying $ProjectName to $Environment ..." -ForegroundColor Green
 
+# The Lambda needs the OpenAI key; Terraform reads it from TF_VAR_openai_api_key
+if (-not $env:TF_VAR_openai_api_key) {
+    throw "TF_VAR_openai_api_key is not set. Run: `$env:TF_VAR_openai_api_key = sk-..."
+}
+
 # 1. Build Lambda package
 Set-Location (Split-Path $PSScriptRoot -Parent)   # project root
 Write-Host "Building Lambda package..." -ForegroundColor Yellow
@@ -24,7 +29,14 @@ Set-Location ..
 
 # 2. Terraform workspace & apply
 Set-Location terraform
-terraform init -input=false
+$awsAccountId = aws sts get-caller-identity --query Account --output text
+$awsRegion = if ($env:DEFAULT_AWS_REGION) { $env:DEFAULT_AWS_REGION } else { "us-east-1" }
+terraform init -input=false `
+  -backend-config="bucket=twin-terraform-state-$awsAccountId" `
+  -backend-config="key=$Environment/terraform.tfstate" `
+  -backend-config="region=$awsRegion" `
+  -backend-config="dynamodb_table=twin-terraform-locks" `
+  -backend-config="encrypt=true"
 Assert-Success "terraform init"
 
 if (-not (terraform workspace list | Select-String $Environment)) {
